@@ -1,0 +1,13 @@
+outcome,step,estimand,estimate_pp
+visit,1. Naive: exposed vs control,effect of seeing ad (biased),37.633670199706636
+visit,2. Unadjusted CACE,effect of seeing ad,28.699618005843746
+visit,3. Lin-adjusted CACE,effect of seeing ad,22.185299194074172
+visit,4. Unadjusted ITT,effect of assignment,1.0342403129198283
+visit,5. Post-stratified ITT (f0),effect of assignment,0.9335464466796075
+visit,6. Lin-adjusted ITT,effect of assignment,0.7853848899268008
+conversion,1. Naive: exposed vs control,effect of seeing ad (biased),5.184651892240374
+conversion,2. Unadjusted CACE,effect of seeing ad,3.1963863885825594
+conversion,3. Lin-adjusted CACE,effect of seeing ad,2.5055506457729413
+conversion,4. Unadjusted ITT,effect of assignment,0.11518730521316278
+conversion,5. Post-stratified ITT (f0),effect of assignment,0.10057093677288559
+conversion,6. Lin-adjusted ITT,effect of assignment,0.08869935000299761

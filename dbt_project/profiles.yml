@@ -1,0 +1,7 @@
+criteo_uplift:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: ../data/processed/criteo.duckdb
+      threads: 4

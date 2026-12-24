@@ -1,0 +1,36 @@
+version: 2
+
+models:
+  - name: int_users__experiment
+    description: >
+      User-level experiment data with a three-way experiment arm
+      and a fixed, hash-based 70/30 train/test split.
+    columns:
+      - name: user_id
+        tests:
+          - unique
+          - not_null
+      - name: experiment_arm
+        description: "control, treated_exposed, or treated_unexposed"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['control', 'treated_exposed', 'treated_unexposed']
+      - name: data_split
+        description: "train (~70%) or test (~30%); deterministic via md5(user_id)"
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['train', 'test']
+
+  - name: int_users__feature_deciles
+    description: >
+      Value-based decile (1-10) for each of the 12 features.
+      Ties share a bucket, so bucket sizes can be uneven.
+    columns:
+      - name: user_id
+        tests:
+          - unique
+          - not_null

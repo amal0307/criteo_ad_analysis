@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: stg_criteo__users
+    description: "Cleaned, renamed user-level experiment data. One row per user."
+    columns:
+      - name: user_id
+        description: "Row number from the original file; unique per user."
+        tests:
+          - unique
+          - not_null
+
+      - name: is_treated
+        description: "True if the user was randomly assigned to the ad-eligible group."
+        tests:
+          - not_null
+          - accepted_values:
+              values: [true, false]
+              quote: false
+
+      - name: is_exposed
+        description: "True if the user actually saw at least one ad."
+        tests:
+          - not_null
+
+      - name: did_visit
+        description: "True if the user visited the advertiser's site."
+        tests:
+          - not_null
+
+      - name: did_convert
+        description: "True if the user converted (purchased)."
+        tests:
+          - not_null

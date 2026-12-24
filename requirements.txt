@@ -1,0 +1,26 @@
+# data + SQL
+duckdb
+dbt-core
+dbt-duckdb
+pandas
+pyarrow
+numpy
+
+# stats
+scipy
+statsmodels
+
+# modeling
+scikit-learn
+lightgbm
+econml
+scikit-uplift
+
+# viz + app
+matplotlib
+seaborn
+plotly
+streamlit
+
+# notebooks
+jupyter

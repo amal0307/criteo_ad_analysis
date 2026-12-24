@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    description: "Raw Criteo Uplift v2.1 data, loaded as-is from the CSV by src/uplift/load_raw.py"
+    tables:
+      - name: criteo_uplift
+        description: "One row per user from a randomized ad incrementality test (13.98M rows)."

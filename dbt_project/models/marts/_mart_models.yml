@@ -1,0 +1,33 @@
+version: 2
+
+models:
+  - name: mart_experiment_health
+    description: "SRM chi-square check and delivery/compliance diagnostics. One row."
+    columns:
+      - name: srm_chi2
+        tests: [not_null]
+
+  - name: mart_covariate_balance
+    description: "Standardized mean difference between treated and control for each feature."
+    columns:
+      - name: feature
+        tests: [unique, not_null]
+
+  - name: mart_experiment_effects
+    description: "ITT and CACE estimates with 95% CIs for visit and conversion."
+    columns:
+      - name: outcome
+        tests:
+          - unique
+          - not_null
+          - accepted_values:
+              arguments:
+                values: ['visit', 'conversion']
+
+  - name: mart_segment_effects
+    description: "Per-decile ITT for every feature; descriptive heterogeneity analysis."
+    columns:
+      - name: feature
+        tests: [not_null]
+      - name: decile
+        tests: [not_null]
