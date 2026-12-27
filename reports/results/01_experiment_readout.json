@@ -1,0 +1,72 @@
+{
+  "n_users": 13979592,
+  "n_treated": 11882655,
+  "n_control": 2096937,
+  "treatment_ratio": 0.8500001287591226,
+  "srm_chi2": 1.8177758482423775e-06,
+  "srm_detected": false,
+  "n_control_exposed": 0,
+  "compliance_rate": 0.036036727482199896,
+  "max_abs_smd_treated_vs_control": 0.048836340216689714,
+  "max_abs_smd_exposed_vs_control": 1.4312456265549338,
+  "outcomes": {
+    "visit": {
+      "rate_control": 0.03820095691954503,
+      "rate_treated": 0.048543360048743316,
+      "naive_exposed_vs_control": 0.37633670199706637,
+      "complier_baseline": 0.1275414788581739,
+      "itt_unadjusted": 0.010342403129198284,
+      "itt_unadjusted_ci": [
+        0.010055622944060531,
+        0.010629183314336037
+      ],
+      "itt_post_stratified": 0.009335464466796076,
+      "itt_lin_adjusted": 0.007853848899268007,
+      "itt_lin_adjusted_se": 0.000262317625040915,
+      "variance_reduction_lin": 0.20009179508082675,
+      "cace_unadjusted": 0.28699618005843747,
+      "cace_lin_adjusted": 0.22185299194074173,
+      "cace_lin_adjusted_ci": [
+        0.20732965906624506,
+        0.2363763248152384
+      ],
+      "mde_abs": 0.0004022360039140735,
+      "mde_relative": 0.010529474556389308,
+      "n_needed_85_15": 36668.31801679244,
+      "n_needed_50_50": 18700.84218856414
+    },
+    "conversion": {
+      "rate_control": 0.0019375880152813366,
+      "rate_treated": 0.0030894610674129645,
+      "naive_exposed_vs_control": 0.05184651892240374,
+      "complier_baseline": 0.021820243051859478,
+      "itt_unadjusted": 0.0011518730521316279,
+      "itt_unadjusted_ci": [
+        0.0010845045523244809,
+        0.0012192415519387749
+      ],
+      "itt_post_stratified": 0.0010057093677288559,
+      "itt_lin_adjusted": 0.0008869935000299761,
+      "itt_lin_adjusted_se": 6.925469799140259e-05,
+      "variance_reduction_lin": 0.0287164953376825,
+      "cace_unadjusted": 0.031963863885825596,
+      "cace_lin_adjusted": 0.02505550645772941,
+      "cace_lin_adjusted_ci": [
+        0.021221189065236266,
+        0.028889823850222558
+      ],
+      "mde_abs": 9.228077217163974e-05,
+      "mde_relative": 0.04762662209088893,
+      "n_needed_85_15": 151312.83026403753,
+      "n_needed_50_50": 77169.54343465915
+    }
+  },
+  "holdout_users_needed_vs_50_50": {
+    "0.50": 1.0,
+    "0.70": 1.1904761904761902,
+    "0.80": 1.5625,
+    "0.85": 1.9607843137254897,
+    "0.90": 2.7777777777777786,
+    "0.95": 5.263157894736837
+  }
+}

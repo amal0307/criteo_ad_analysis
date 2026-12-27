@@ -1,0 +1,354 @@
+{
+  "assumptions": {
+    "value_per_visit": 1.0,
+    "cost_per_user": 0.005,
+    "break_even_uplift": 0.005,
+    "note": "Hypothetical economics; Criteo does not publish costs or values. Units: value of one incremental visit = 1."
+  },
+  "propensity_auc": 0.5092766249846759,
+  "propensity_q01": 0.8326790901082796,
+  "propensity_q99": 0.9017420878870186,
+  "propensity_max": 0.9798122118030179,
+  "itt_visit_unweighted": 0.010298085359017897,
+  "itt_visit_ipw": 0.00698137744445447,
+  "policies_base_case": {
+    "Response model": {
+      "best_share_targeted": 0.1941941529,
+      "max_profit_per_million": 5608.1262447014,
+      "incremental_visits_per_million": 6579.097009328,
+      "pct_of_best_profit": 100.5650182717
+    },
+    "S-learner (uplift)": {
+      "best_share_targeted": 0.1931932516,
+      "max_profit_per_million": 5576.6173377988,
+      "incremental_visits_per_million": 6542.5835959865,
+      "pct_of_best_profit": 100.0
+    },
+    "S-learner threshold rule (score > break-even)": {
+      "best_share_targeted": 0.1843321772,
+      "max_profit_per_million": 5544.2629343082,
+      "incremental_visits_per_million": 6465.9238203728,
+      "pct_of_best_profit": 99.4198202686
+    },
+    "X-learner (uplift)": {
+      "best_share_targeted": 0.2062061599,
+      "max_profit_per_million": 5193.6496552623,
+      "incremental_visits_per_million": 6224.6804549014,
+      "pct_of_best_profit": 93.1326167937
+    },
+    "Random": {
+      "best_share_targeted": 0.9969968195,
+      "max_profit_per_million": 1985.3819580352,
+      "incremental_visits_per_million": 6970.3660556202,
+      "pct_of_best_profit": 35.6019041253
+    },
+    "Target everyone": {
+      "best_share_targeted": 1.0,
+      "max_profit_per_million": 1981.3774444545,
+      "incremental_visits_per_million": 6981.3774444545,
+      "pct_of_best_profit": 35.5300951174
+    }
+  },
+  "sensitivity": [
+    {
+      "break_even_pp": 0.05,
+      "S-learner (uplift) profit": 6755.8669767433,
+      "S-learner (uplift) share": 0.5165165394,
+      "Response model profit": 6738.8677486492,
+      "Response model share": 0.3453454992,
+      "Random profit": 6481.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 6481.3774444545,
+      "uplift_vs_response_pct": 0.2522564432,
+      "uplift_vs_everyone_pct": 4.2350493339
+    },
+    {
+      "break_even_pp": 0.061,
+      "S-learner (uplift) profit": 6699.0501574074,
+      "S-learner (uplift) share": 0.5165165394,
+      "Response model profit": 6700.8797437362,
+      "Response model share": 0.3453454992,
+      "Random profit": 6371.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 6371.3774444545,
+      "uplift_vs_response_pct": -0.0273036735,
+      "uplift_vs_everyone_pct": 5.1428865392
+    },
+    {
+      "break_even_pp": 0.073,
+      "S-learner (uplift) profit": 6637.0681726773,
+      "S-learner (uplift) share": 0.5165165394,
+      "Response model profit": 6659.4382838311,
+      "Response model share": 0.3453454992,
+      "Random profit": 6251.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 6251.3774444545,
+      "uplift_vs_response_pct": -0.3359158866,
+      "uplift_vs_everyone_pct": 6.1696919063
+    },
+    {
+      "break_even_pp": 0.089,
+      "S-learner (uplift) profit": 6578.7372471039,
+      "S-learner (uplift) share": 0.2872872668,
+      "Response model profit": 6604.1830039576,
+      "Response model share": 0.3453454992,
+      "Random profit": 6091.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 6091.3774444545,
+      "uplift_vs_response_pct": -0.3852975733,
+      "uplift_vs_everyone_pct": 8.0008143822
+    },
+    {
+      "break_even_pp": 0.108,
+      "S-learner (uplift) profit": 6524.1526664172,
+      "S-learner (uplift) share": 0.2872872668,
+      "Response model profit": 6538.5673591079,
+      "Response model share": 0.3453454992,
+      "Random profit": 5901.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 5901.3774444545,
+      "uplift_vs_response_pct": -0.2204564379,
+      "uplift_vs_everyone_pct": 10.5530484675
+    },
+    {
+      "break_even_pp": 0.131,
+      "S-learner (uplift) profit": 6458.0765950596,
+      "S-learner (uplift) share": 0.2872872668,
+      "Response model profit": 6459.1378942898,
+      "Response model share": 0.3453454992,
+      "Random profit": 5671.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 5671.3774444545,
+      "uplift_vs_response_pct": -0.0164309734,
+      "uplift_vs_everyone_pct": 13.8713947063
+    },
+    {
+      "break_even_pp": 0.158,
+      "S-learner (uplift) profit": 6380.5090330311,
+      "S-learner (uplift) share": 0.2872872668,
+      "Response model profit": 6374.0084747827,
+      "Response model share": 0.2702702767,
+      "Random profit": 5401.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 5401.3774444545,
+      "uplift_vs_response_pct": 0.1019854033,
+      "uplift_vs_everyone_pct": 18.1274424653
+    },
+    {
+      "break_even_pp": 0.192,
+      "S-learner (uplift) profit": 6282.8313623286,
+      "S-learner (uplift) share": 0.2872872668,
+      "Response model profit": 6282.116580701,
+      "Response model share": 0.2702702767,
+      "Random profit": 5061.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 5061.3774444545,
+      "uplift_vs_response_pct": 0.0113780383,
+      "uplift_vs_everyone_pct": 24.1328359973
+    },
+    {
+      "break_even_pp": 0.232,
+      "S-learner (uplift) profit": 6172.9591341522,
+      "S-learner (uplift) share": 0.2402403784,
+      "Response model profit": 6174.0084700165,
+      "Response model share": 0.2702702767,
+      "Random profit": 4661.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 4661.3774444545,
+      "uplift_vs_response_pct": -0.0169960224,
+      "uplift_vs_everyone_pct": 32.4277900194
+    },
+    {
+      "break_even_pp": 0.281,
+      "S-learner (uplift) profit": 6055.241348756,
+      "S-learner (uplift) share": 0.2402403784,
+      "Response model profit": 6041.5760344281,
+      "Response model share": 0.2702702767,
+      "Random profit": 4171.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 4171.3774444545,
+      "uplift_vs_response_pct": 0.2261879061,
+      "uplift_vs_everyone_pct": 45.1616745161
+    },
+    {
+      "break_even_pp": 0.341,
+      "S-learner (uplift) profit": 5914.1590896341,
+      "S-learner (uplift) share": 0.2332333544,
+      "Response model profit": 5917.2354620219,
+      "Response model share": 0.1951952925,
+      "Random profit": 3571.3774444158,
+      "Random share": 1.0,
+      "Target everyone profit": 3571.3774444545,
+      "uplift_vs_response_pct": -0.0519900282,
+      "uplift_vs_everyone_pct": 65.5988251485
+    },
+    {
+      "break_even_pp": 0.413,
+      "S-learner (uplift) profit": 5754.1996477587,
+      "S-learner (uplift) share": 0.2112113813,
+      "Response model profit": 5777.0751577464,
+      "Response model share": 0.1941941529,
+      "Random profit": 2852.769191015,
+      "Random share": 0.9969968195,
+      "Target everyone profit": 2851.3774444545,
+      "uplift_vs_response_pct": -0.3959704411,
+      "uplift_vs_everyone_pct": 101.8042072595
+    },
+    {
+      "break_even_pp": 0.5,
+      "S-learner (uplift) profit": 5576.6173377988,
+      "S-learner (uplift) share": 0.1931932516,
+      "Response model profit": 5608.1262447014,
+      "Response model share": 0.1941941529,
+      "Random profit": 1985.3819580352,
+      "Random share": 0.9969968195,
+      "Target everyone profit": 1981.3774444545,
+      "uplift_vs_response_pct": -0.5618437519,
+      "uplift_vs_everyone_pct": 181.4515403618
+    },
+    {
+      "break_even_pp": 0.606,
+      "S-learner (uplift) profit": 5392.610215855,
+      "S-learner (uplift) share": 0.1621622137,
+      "Response model profit": 5402.2804426006,
+      "Response model share": 0.1941941529,
+      "Random profit": 928.5653293472,
+      "Random share": 0.9969968195,
+      "Target everyone profit": 921.3774444545,
+      "uplift_vs_response_pct": -0.1790026795,
+      "uplift_vs_everyone_pct": 485.2769946032
+    },
+    {
+      "break_even_pp": 0.734,
+      "S-learner (uplift) profit": 5240.877640893,
+      "S-learner (uplift) share": 0.1181182674,
+      "Response model profit": 5153.7119268562,
+      "Response model share": 0.1941941529,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -358.6225555455,
+      "uplift_vs_response_pct": 1.6913190973,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 0.889,
+      "S-learner (uplift) profit": 5057.7943263464,
+      "S-learner (uplift) share": 0.1181182674,
+      "Response model profit": 4852.7109898219,
+      "Response model share": 0.1941941529,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -1908.6225555455,
+      "uplift_vs_response_pct": 4.2261601186,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 1.077,
+      "S-learner (uplift) profit": 4835.7319835415,
+      "S-learner (uplift) share": 0.1181182674,
+      "Response model profit": 4515.4496340439,
+      "Response model share": 0.1761762616,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -3788.6225555455,
+      "uplift_vs_response_pct": 7.0930333733,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 1.305,
+      "S-learner (uplift) profit": 4566.4223337569,
+      "S-learner (uplift) share": 0.1181182674,
+      "Response model profit": 4132.214745794,
+      "Response model share": 0.1621622137,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -6068.6225555455,
+      "uplift_vs_response_pct": 10.5078659914,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 1.581,
+      "S-learner (uplift) profit": 4253.7220798958,
+      "S-learner (uplift) share": 0.1121121448,
+      "Response model profit": 3695.570628916,
+      "Response model share": 0.1461461249,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -8828.6225555455,
+      "uplift_vs_response_pct": 15.1032548698,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 1.916,
+      "S-learner (uplift) profit": 3893.4813285472,
+      "S-learner (uplift) share": 0.1011012774,
+      "Response model profit": 3227.8185810856,
+      "Response model share": 0.1261261927,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -12178.6225555455,
+      "uplift_vs_response_pct": 20.6226815646,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 2.321,
+      "S-learner (uplift) profit": 3553.751300796,
+      "S-learner (uplift) share": 0.0750752225,
+      "Response model profit": 2717.007500727,
+      "Response model share": 0.1261261927,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -16228.6225555455,
+      "uplift_vs_response_pct": 30.796521535,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 2.812,
+      "S-learner (uplift) profit": 3192.5495973276,
+      "S-learner (uplift) share": 0.0730731816,
+      "Response model profit": 2187.953811214,
+      "Response model share": 0.1001001378,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -21138.6225555455,
+      "uplift_vs_response_pct": 45.9148534564,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 3.406,
+      "S-learner (uplift) profit": 2817.6754784695,
+      "S-learner (uplift) share": 0.0530532494,
+      "Response model profit": 1615.2096288441,
+      "Response model share": 0.0680681986,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -27078.6225555455,
+      "uplift_vs_response_pct": 74.4464265289,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 4.127,
+      "S-learner (uplift) profit": 2438.0442413893,
+      "S-learner (uplift) share": 0.0500500689,
+      "Response model profit": 1169.8090332308,
+      "Response model share": 0.0610611746,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -34288.6225555455,
+      "uplift_vs_response_pct": 108.4138668904,
+      "uplift_vs_everyone_pct": null
+    },
+    {
+      "break_even_pp": 5.0,
+      "S-learner (uplift) profit": 2038.996016888,
+      "S-learner (uplift) share": 0.0380380619,
+      "Response model profit": 685.4761325169,
+      "Response model share": 0.0410412424,
+      "Random profit": 0.0,
+      "Random share": 0.0,
+      "Target everyone profit": -43018.6225555455,
+      "uplift_vs_response_pct": 197.4568945824,
+      "uplift_vs_everyone_pct": null
+    }
+  ]
+}
